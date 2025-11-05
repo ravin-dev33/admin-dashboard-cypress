@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "cypress": "cypress open",
     "cypress:headless": "cypress run",
-    "predeploy": "npm run build && cp dist/index.html dist/404.html",
+    "predeploy": "npm run build && powershell Copy-Item -Path dist/index.html -Destination dist/404.html",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
