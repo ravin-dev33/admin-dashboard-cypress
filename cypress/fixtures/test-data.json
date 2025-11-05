@@ -1,0 +1,38 @@
+{
+  "credentials": {
+    "valid": {
+      "email": "test@example.com",
+      "password": "password123"
+    },
+    "invalid": {
+      "email": "wrong@example.com",
+      "password": "wrongpassword"
+    }
+  },
+  "user": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@example.com",
+    "phone": "1234567890",
+    "age": 30,
+    "role": "user",
+    "status": "active",
+    "company": {
+      "title": "Software Engineer"
+    },
+    "address": {
+      "city": "New York",
+      "state": "NY"
+    }
+  },
+  "product": {
+    "title": "Test Product",
+    "description": "This is a test product description",
+    "price": 99.99,
+    "category": "electronics",
+    "brand": "TestBrand",
+    "rating": 4.5,
+    "stock": 100
+  }
+}
+
